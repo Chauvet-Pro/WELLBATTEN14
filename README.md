@@ -2,6 +2,9 @@
 
 ## Software Versions
 
+[V1.00.003 - WELL Batten 14](https://github.com/Chauvet-Pro/WELLBATTEN14/blob/32571b976a707fbdec45f66f0270c6c672376234/firmware/V1.00.003.zip)
+- Activates NFC functions and updates display to new Chauvet standards
+
 [V1.0.4 - WELL Batten 14](https://github.com/Chauvet-Pro/WELLBATTEN14/raw/refs/heads/main/firmware/V1.0.4.zip)
 - Fixes the preset color issue with the RF remote
 
